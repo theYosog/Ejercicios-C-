@@ -1,0 +1,14 @@
+C:\Users\Julian Torrez\OneDrive\Documentos\2-UAM Julian\II SEMESTRE\Progaramacion estructurada\Ejercicios C#\Trabajos\bin\Debug\net9.0\Trabajos.exe
+C:\Users\Julian Torrez\OneDrive\Documentos\2-UAM Julian\II SEMESTRE\Progaramacion estructurada\Ejercicios C#\Trabajos\bin\Debug\net9.0\Trabajos.deps.json
+C:\Users\Julian Torrez\OneDrive\Documentos\2-UAM Julian\II SEMESTRE\Progaramacion estructurada\Ejercicios C#\Trabajos\bin\Debug\net9.0\Trabajos.runtimeconfig.json
+C:\Users\Julian Torrez\OneDrive\Documentos\2-UAM Julian\II SEMESTRE\Progaramacion estructurada\Ejercicios C#\Trabajos\bin\Debug\net9.0\Trabajos.dll
+C:\Users\Julian Torrez\OneDrive\Documentos\2-UAM Julian\II SEMESTRE\Progaramacion estructurada\Ejercicios C#\Trabajos\bin\Debug\net9.0\Trabajos.pdb
+C:\Users\Julian Torrez\OneDrive\Documentos\2-UAM Julian\II SEMESTRE\Progaramacion estructurada\Ejercicios C#\Trabajos\obj\Debug\net9.0\Trabajos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Julian Torrez\OneDrive\Documentos\2-UAM Julian\II SEMESTRE\Progaramacion estructurada\Ejercicios C#\Trabajos\obj\Debug\net9.0\Trabajos.AssemblyInfoInputs.cache
+C:\Users\Julian Torrez\OneDrive\Documentos\2-UAM Julian\II SEMESTRE\Progaramacion estructurada\Ejercicios C#\Trabajos\obj\Debug\net9.0\Trabajos.AssemblyInfo.cs
+C:\Users\Julian Torrez\OneDrive\Documentos\2-UAM Julian\II SEMESTRE\Progaramacion estructurada\Ejercicios C#\Trabajos\obj\Debug\net9.0\Trabajos.csproj.CoreCompileInputs.cache
+C:\Users\Julian Torrez\OneDrive\Documentos\2-UAM Julian\II SEMESTRE\Progaramacion estructurada\Ejercicios C#\Trabajos\obj\Debug\net9.0\Trabajos.dll
+C:\Users\Julian Torrez\OneDrive\Documentos\2-UAM Julian\II SEMESTRE\Progaramacion estructurada\Ejercicios C#\Trabajos\obj\Debug\net9.0\refint\Trabajos.dll
+C:\Users\Julian Torrez\OneDrive\Documentos\2-UAM Julian\II SEMESTRE\Progaramacion estructurada\Ejercicios C#\Trabajos\obj\Debug\net9.0\Trabajos.pdb
+C:\Users\Julian Torrez\OneDrive\Documentos\2-UAM Julian\II SEMESTRE\Progaramacion estructurada\Ejercicios C#\Trabajos\obj\Debug\net9.0\Trabajos.genruntimeconfig.cache
+C:\Users\Julian Torrez\OneDrive\Documentos\2-UAM Julian\II SEMESTRE\Progaramacion estructurada\Ejercicios C#\Trabajos\obj\Debug\net9.0\ref\Trabajos.dll
